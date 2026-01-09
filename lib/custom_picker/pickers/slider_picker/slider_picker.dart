@@ -132,7 +132,7 @@ class _SlidePickerState extends State<SlidePicker> {
     List<SizedBox> sliders = [
       for (TrackType trackType in trackTypes)
         SizedBox(
-          height: 82,
+          height: 72,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [

@@ -16,7 +16,7 @@ class PickersSelectorRow extends StatefulWidget {
 
 class _PickersSelectorRowState extends State<PickersSelectorRow> {
   int typeIndex = 0;
-  final List<String> typeText = ["Grid", "Spectrum", "Sliders"];
+  final List<String> typeText = ["グリッド", "スペクトラム", "スライダ"];
 
   @override
   void initState() {

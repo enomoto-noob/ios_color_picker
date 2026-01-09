@@ -70,7 +70,7 @@ class _IosColorPickerState extends State<IosColorPicker> {
                       width: 40,
                     ),
                     Text(
-                      'Colors',
+                      'カラー',
                       style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                           fontSize: 17,
                           color: Colors.white,
@@ -101,7 +101,7 @@ class _IosColorPickerState extends State<IosColorPicker> {
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 17.0),
                 child: Text(
-                  'OPACITY',
+                  '不透明度',
                   style: Theme.of(context).textTheme.titleLarge?.copyWith(
                       fontSize: 13, color: Colors.white.withValues(alpha: 0.6)),
                 ),
