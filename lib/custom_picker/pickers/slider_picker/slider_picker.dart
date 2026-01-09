@@ -188,7 +188,7 @@ class _SlidePickerState extends State<SlidePicker> {
             mainAxisAlignment: MainAxisAlignment.end,
             children: [
               Text(
-                "Display P3 Hex Color #",
+                "Display P3 16進数カラー値",
                 style: Theme.of(context)
                     .textTheme
                     .titleMedium
